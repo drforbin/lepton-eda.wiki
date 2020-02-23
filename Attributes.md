@@ -1,1 +1,2 @@
-testing
+All things start with Symbols in a schematic created with lepton-schematic. Attached to these Symbols are attributes.
+These attributes have a value associated with them. An example of this would be the value attribute which is attached to a resistor, for example 'value=100k'. 
