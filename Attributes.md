@@ -2,7 +2,7 @@ All things start with Symbols in a schematic created with lepton-schematic. Atta
 These attributes have a value associated with them. An example of this would be the value attribute which is attached to a resistor, for example 'value=100k'. Some of these attributes are predefined for a symbol, and some are used within the context of spice simulation. Examples would be the spice include symbol, spice directive, spice model symbol. These various attributes must be defined before a workable spice model can be created. The workflow is roughly;
 
 * [`Create`](Schematics) Schematics using appropriate symbols containing necessary attributes.
-* Run the netlister (lepton-netlist) on it.
+* [`Run`](netlister) the netlister (lepton-netlist) on it.
 * Use the netlist created to run threw ngspice or some other spice engine.
 * View the plot(s) in ngspice or gaw or some other viewer.
 * Refine and repeat.
