@@ -3,7 +3,7 @@ Welcome to the lepton-eda wiki!
 
 ### The Basics
 
-* [`Start`](Attributes)
+* [`Start`](Attributes) The background information.
 * [`Create`](Schematics) Schematics using appropriate symbols containing necessary attributes.
 * [`Run`](Netlister) the netlister (lepton-netlist) on it.
 * [`Use`](NGspice) the netlist created to run threw ngspice or some other spice engine.
