@@ -8,4 +8,4 @@ Please pay special attention to the two (SPICE) attributes. Both are just symbol
 For example a model attribute can be included in the symbol itself. This attribute would have a spice model on one line. Also the file attribute can be included with a symbol which directs netlister to use that file which presumably contains a spice model. Please have a look at the voltage doubler example in the repository. 
 
 
-* [`Create`](Netlister)  
+* [`NEXT`](Netlister)  
