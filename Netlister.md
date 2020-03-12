@@ -4,6 +4,13 @@ This file is what is fed into a simulator such as ngspice. This workflow emulate
 
 * lepton-netister -g spice-sdb -o out.net doubler.sch
 
+This is what a model looks like.
+
+...
+* D1N4148 diode model(internet)spice3
+.model D1N4148 D (IS=0.1PA, RS=16 CJO=2PF TT=12N BV=100 IBV=0.1PA)
+...
+
 
 
 Please see full netlister doc for description and options.  
