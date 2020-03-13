@@ -24,4 +24,4 @@ Please see full netlister doc for description and options.
 
 
 
-* [`NEXT`](NGspice)
+* [`Do simulations with spice`](NGspice)
