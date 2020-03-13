@@ -8,4 +8,4 @@ The next step is to display the file produced by spice. The command used by ngsp
 
 
 
-* [`NEXT`](Repeat)
+* [`Review results and repeat`](Repeat)
