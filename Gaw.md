@@ -2,7 +2,7 @@ The next step is to display the file produced by spice. The command used by ngsp
 
 [[/images/panel.png]]
 
-Please notice the classic voltage doubler wave form(s). All is well, so there is no need to change parameters and re-run.
+Please notice the classic voltage doubler wave form(s). All is well, so there is no need to change parameters and re-run. Notice the it did not double the voltage. This is due to the voltage drop across the diodes.
 
 
 
