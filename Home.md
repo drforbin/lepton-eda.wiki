@@ -1,4 +1,4 @@
-Welcome to the lepton-eda wiki!
+Welcome to the spice simulation lepton-eda wiki!
 
 
 ### The Basics
