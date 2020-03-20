@@ -28,4 +28,4 @@ Our *λεπτόν* to FOSS EDA world.
 
 ## Spice HOwto
 
-*[Spice howto](spicehowto)
+* [Spice howto](spicehowto)
