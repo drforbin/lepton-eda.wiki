@@ -1,12 +1,34 @@
-All things start with Symbols in a schematic created with lepton-schematic. Attached to these Symbols are attributes.
-These attributes have a value associated with them. An example of this would be the value attribute which is attached to a resistor, for example 'value=100k'. Some of these attributes are predefined for a symbol, and some are used within the context of spice simulation. Examples would be the spice include symbol, spice directive, spice model symbol. These various attributes must be defined before a workable spice model can be created. The workflow is roughly;
+# Lepton EDA Attributes
 
-* [`Create`](Schematics) Schematics using appropriate symbols containing necessary attributes.
-* [`Run`](Netlister) the netlister (lepton-netlist) on it.
-* [`Use`](NGspice) the netlist created to run through ngspice or some other spice engine.
-* [`View`](Gaw) the plot(s) in ngspice or gaw or some other viewer.
-* [`Refine`](Repeat) and repeat.
+## Legacy gEDA attributes
+Please see
+[gEDA Master Attributes List](http://wiki.geda-project.org/geda:master_attributes_list)
+for more information.
 
-The netlister is at the heart of this process. It reads the schematic and examines how the various components are connected and the value(s) of those components. The netlister than transforms those schematics into a form spice understands, a (netlist). I will proceed threw each of the above steps detailing the procedure. Please refer to the voltage doubler example in the repository. 
- 
-* [`Go on to Create Schematic`](Schematics)
+## Lepton Extensions
+
+### *symbol* attribute
+
+The attribute `symbol=` changes meaning of symbols in schematic,
+that is, the way how *lepton-netlist* treats them. Such symbols
+will be processed in a special way, not as ordinary components.
+
+The reason is that `graphical=1` attribute is overloaded and the netlister has to use various tricks (e.g. in DRC) to make things done.
+
+#### symbol=nc
+`symbol=nc`, means that the symbol will be treated as a *no-connect* symbol.  The netlister won't output its connection in the full list of schematic connections.  DRC will suppress errors on connections having only one pin connected to such a symbol. The attribute is equivalent to the legacy set of attributes as follows:
+```
+graphical=1
+device=DRC_Directive
+value=NoConnection
+```
+
+Other possible future uses of the `symbol=` attribute are given below.
+
+#### symbol=power
+The attribute could be used to filter out power symbols from schematic components.
+
+It could replace the `net=` and `graphical=` attributes, as well as some DRC attributes, to make the DRC logic more strict, and solve some net renaming issues.
+
+#### symbol=schematic-port
+The attribute could be used to mark ports in hierarchical schematics in order to simplify the netlister logic.

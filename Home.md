@@ -1,11 +1,26 @@
-Welcome to the spice simulation lepton-eda wiki!
+## Lepton EDA wiki
 
+Lambda Electronics Program for Technicians, Open-minded and Novices.
 
-### The Basics
+Our *λεπτόν* to FOSS EDA world.
 
-* [`Start`](Attributes) The background information.
-* [`Create`](Schematics) Schematics using appropriate symbols containing necessary attributes.
-* [`Run`](Netlister) the netlister (lepton-netlist) on it.
-* [`Use`](NGspice) the netlist created to run through ngspice or some other spice engine.
-* [`View`](Gaw) the plot(s) in ngspice or gaw or some other viewer.
-* [`Refine`](Repeat) and repeat.
+**Lepton EDA** is a fork of gEDA's *geda-gaf* project.
+
+## Documentation and Examples
+
+### Configuration
+* [`Configuration Settings`](Configuration-Settings) [`Lepton Attributes`](Attributes)
+
+### Portability
+* [`Debian`](Debian) [`Cygwin`](Cygwin) [`FreeBSD`](FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`OSX`](OSX)
+
+### Examples and Screenshots
+* [`Verilog example`](Verilog-example) [`Screenshots`](Screenshots) [`Scheme scripting examples`](Scripting-examples)
+
+## Development
+
+* [`Roadmap`](Roadmap) [`Release Engineering`](Release-engineering)
+
+### Blueprints
+* [`Resource libraries`](Resource-libraries) [`Composite signal support`](Composite-signal-support) [`Menu and Toolbar system`](Menu-and-toolbar-system) [`Per project libraries`](Per-project-symbol-and-source-libraries)
+* [`Blueprints on gEDA's Launchpad page`](https://blueprints.launchpad.net/geda)
