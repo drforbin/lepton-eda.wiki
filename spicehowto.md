@@ -3,7 +3,7 @@ Welcome to the spice simulation lepton-eda wiki!
 
 ### The Basics
 
-* [`Start`](spice_Attributes) The background information.
+* [`Start`](Attributes_spice) The background information.
 * [`Create`](Schematics) Schematics using appropriate symbols containing necessary attributes.
 * [`Run`](Netlister) the netlister (lepton-netlist) on it.
 * [`Use`](NGspice) the netlist created to run through ngspice or some other spice engine.
